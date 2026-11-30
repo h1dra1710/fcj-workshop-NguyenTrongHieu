@@ -8,7 +8,7 @@ pre: " <b> 7. </b> "
 
 # Chia sẻ và góp ý về chương trình FCAJ
 
-Đây là bản nháp để mình hoàn thiện bằng trải nghiệm cá nhân trước khi nộp. Nội dung của Nguyễn Huy Phong không được dùng làm nhận xét của mình.
+Đây là bản nháp để mình hoàn thiện bằng trải nghiệm cá nhân trước khi nộp.
 
 ## Giá trị từ quá trình thực hành
 

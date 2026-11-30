@@ -8,7 +8,7 @@ pre: " <b> 7. </b> "
 
 # Feedback on the FCAJ program
 
-This is a draft to complete with my own experience before submission. Nguyen Huy Phong's personal feedback is not presented as mine.
+This is a draft to complete with my own experience before submission.
 
 ## Value of the hands-on project
 
