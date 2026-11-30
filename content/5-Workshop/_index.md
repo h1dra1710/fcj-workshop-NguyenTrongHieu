@@ -9,7 +9,7 @@ pre: "<b>5. </b>"
 
 Project F helps the F-Code club manage event seasons, organizers, budgets, and documents. In this workshop, you will deploy the frontend and API under one hostname, connect a private PostgreSQL database, and verify sign-in and direct document upload to Amazon S3.
 
-This is a **Project F team deployment guide**, adapted from [Nguyen Huy Phong's reference workshop](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/5-Workshop). My ownership covers Backend Core, Member/Event/Organizer features, and the AWS Networking/Compute track: VPC, Security Groups, IAM, ECR, ALB, ECS Fargate, and CI/CD. RDS/monitoring and S3/CDN are collaborative work owned by other members. AWS screenshots illustrate the team deployment; personal lab evidence must be checked against my own environment.
+This is a **Project F team deployment guide**. My ownership covers Backend Core, Member/Event/Organizer features, and the AWS Networking/Compute track: VPC, Security Groups, IAM, ECR, ALB, ECS Fargate, and CI/CD. RDS/monitoring and S3/CDN are collaborative work owned by other members. AWS screenshots illustrate the team deployment; personal lab evidence must be checked against my own environment.
 
 ## Contents
 

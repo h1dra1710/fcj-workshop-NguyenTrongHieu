@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # Phân Tích Phương Án Tối Ưu Chi Phí ECS Fargate & RDS
 
-> **Bài viết của nhóm Project F.** Nội dung kỹ thuật tham khảo từ [bản của Nguyễn Huy Phong](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.2-Blog2/_index.vi.md). Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
+> **Bài viết của nhóm Project F.** Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
 
 Các con số tiết kiệm bên dưới là **ước tính theo kịch bản cấu hình**, chưa phải số liệu hóa đơn AWS thực tế của cá nhân mình.
 

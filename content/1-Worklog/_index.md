@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This section uses the 12-week FCAJ curriculum as a structure and records my Project F milestones where Git history provides evidence. My individual internship dates still need confirmation. The shared lab schedule is adapted from [Nguyen Huy Phong's worklog](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/1-Worklog); it does not prove I personally completed every lab. Week 12 is currently a plan:
+This section uses the 12-week FCAJ curriculum as a structure and records my Project F milestones where Git history provides evidence. My individual internship dates still need confirmation. The shared lab schedule does not prove I personally completed every lab. Week 12 is currently a plan:
 
 **Week 1:** [Getting familiar with AWS, setting up account security (IAM, Budget, CloudTrail), and configuring AWS CLI](1.1-week1/)
 

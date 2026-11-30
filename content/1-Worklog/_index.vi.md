@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Phần này dùng lịch học FCAJ 12 tuần làm khung và ghi riêng những dấu mốc Project F của mình có thể đối chiếu với lịch sử Git. Ngày bắt đầu/kết thúc thực tập cá nhân cần xác nhận. Nội dung lab chung tham khảo từ [worklog của Nguyễn Huy Phong](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/1-Worklog), không mặc nhiên là minh chứng cá nhân đã hoàn thành mọi lab. Tuần 12 hiện là kế hoạch:
+Phần này dùng lịch học FCAJ 12 tuần làm khung và ghi riêng những dấu mốc Project F của mình có thể đối chiếu với lịch sử Git. Ngày bắt đầu/kết thúc thực tập cá nhân cần xác nhận. Nội dung lab chung không mặc nhiên là minh chứng cá nhân đã hoàn thành mọi lab. Tuần 12 hiện là kế hoạch:
 
 **Tuần 1:** [Làm quen với AWS, thiết lập bảo mật tài khoản (IAM, Budget, CloudTrail) và cấu hình AWS CLI](1.1-week1/)
 

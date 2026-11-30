@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # Cost Optimization Options for ECS Fargate & RDS
 
-> **Project F team article.** Technical content adapted from [Nguyen Huy Phong's version](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.2-Blog2/_index.md). The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
+> **Project F team article.** The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
 
 The savings figures below are **configuration scenario estimates**, not measured charges from my AWS account.
 

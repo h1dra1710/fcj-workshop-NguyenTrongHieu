@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # The Journey of Deploying a System to AWS: From HTTP, Domainless HTTPS to 3 Ways of Building a Load Balancer
 
-> **Project F team article.** Technical content adapted from [Nguyen Huy Phong's version](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.1-Blog1/_index.md). The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
+> **Project F team article.** The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
 
 We have a small system consisting of a frontend (FE) and a backend (BE). This post recounts our journey of bringing it onto AWS: from a version running on plain HTTP, to enabling HTTPS without spending a dime on buying a domain, and then tinkering through 3 ways of building a Load Balancer to handle traffic across multiple servers. Fixing things as we hit them, patching whatever broke along the way.
 

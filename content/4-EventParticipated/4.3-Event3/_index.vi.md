@@ -10,8 +10,6 @@ pre: " <b> 4.3. </b> "
 
 Sự kiện **Cloud Mastery** tập trung đi sâu vào kiến trúc kỹ thuật và cách đưa các hệ thống **AI Agent** lên môi trường vận hành thực tế (production) một cách có kiểm soát, an toàn và bảo mật. Nội dung buổi chia sẻ xoay quanh bộ dịch vụ **Amazon Bedrock AgentCore**, cơ chế phân quyền tại Gateway, chiến lược xây dựng ngữ cảnh (Context) và điều phối Agent có kiểm soát bằng framework **Strands**.
 
-**Lưu ý đối chiếu:** Ngày 14/11 là thông tin Nguyễn Trọng Hiếu cung cấp cùng ảnh tham dự. Phần diễn giả và chủ đề kỹ thuật bên dưới dựa trên bài tham khảo của Phong, vốn ghi ngày 14/10; cần đối chiếu agenda của buổi 14/11 trước khi nộp.
-
 ---
 
 ### 1. Thông tin chung

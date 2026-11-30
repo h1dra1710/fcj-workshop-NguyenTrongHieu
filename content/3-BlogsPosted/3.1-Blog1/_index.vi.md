@@ -8,7 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # Hành trình đưa hệ thống lên AWS: Từ HTTP, HTTPS không cần domain đến 3 cách làm Load Balancer
 
-> **Bài viết của nhóm Project F.** Nội dung kỹ thuật tham khảo từ [bản của Nguyễn Huy Phong](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.1-Blog1/_index.vi.md). Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
+> **Bài viết của nhóm Project F.** Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
 
 Nhóm có một hệ thống nhỏ gồm frontend (FE) và backend (BE). Bài này kể lại hành trình nhóm đem nó lên AWS: từ bản chạy được bằng HTTP thuần, sang bật HTTPS mà không tốn đồng nào mua domain, rồi loay hoay thử qua 3 cách làm Load Balancer để chịu tải cho nhiều server. Cứ đụng đâu gỡ đó, vấp cái gì thì sửa cái nấy.
 

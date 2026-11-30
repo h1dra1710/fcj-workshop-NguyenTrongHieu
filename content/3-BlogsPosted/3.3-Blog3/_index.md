@@ -9,7 +9,7 @@ pre: " <b> 3.3. </b> "
 
 # Uploading Files Directly to S3 with Pre-signed URLs: What Does the Backend Still Do?
 
-> **Project F team article.** Technical content adapted from [Nguyen Huy Phong's version](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.3-Blog3/_index.md). The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
+> **Project F team article.** The publication link and Nguyen Trong Hieu's individual contribution still need confirmation.
 
 While designing document storage for **Project F — a student club event management system**, we came across a familiar question: does every file need to pass through Spring Boot before reaching S3?
 

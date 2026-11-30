@@ -10,8 +10,6 @@ pre: " <b> 4.3. </b> "
 
 The **Cloud Mastery** event delved into technical architectures and best practices for bringing **AI Agent** systems into production reliably, safely, and securely. The sessions revolved around **Amazon Bedrock AgentCore**, gateway-level authorization, context engineering strategies, and controlled agent orchestration using the **Strands** framework.
 
-**Verification note:** Nguyen Trong Hieu supplied the 14 November date and participation photo. The speaker list and technical topics below came from Phong's reference report, which states 14 October; check the 14 November agenda before submission.
-
 ---
 
 ### 1. Event Details

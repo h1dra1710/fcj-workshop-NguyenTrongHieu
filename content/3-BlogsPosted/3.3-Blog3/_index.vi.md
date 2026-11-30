@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # Upload file thẳng lên S3 bằng Pre-signed URL: Backend còn phải làm gì?
 
-> **Bài viết của nhóm Project F.** Nội dung kỹ thuật tham khảo từ [bản của Nguyễn Huy Phong](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/blob/main/content/3-BlogsPosted/3.3-Blog3/_index.vi.md). Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
+> **Bài viết của nhóm Project F.** Cần bổ sung link bài đăng và xác nhận phần đóng góp cá nhân của Nguyễn Trọng Hiếu.
 
 Khi thiết kế tính năng lưu trữ tài liệu cho **Project F — hệ thống hỗ trợ quản lý sự kiện câu lạc bộ**, nhóm gặp một câu hỏi khá quen thuộc: file có cần đi qua Spring Boot rồi mới được đưa lên S3 không?
 

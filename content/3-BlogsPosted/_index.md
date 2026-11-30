@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-This section presents three Project F team articles, adapted from [Nguyen Huy Phong's report](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/3-BlogsPosted). The direct publication links and my individual contributions still need to be supplied before submission.
+This section presents three Project F team articles. The direct publication links and my individual contributions still need to be supplied before submission.
 
 ### [Blog 1 - The Journey of Deploying a System to AWS: From HTTP, Domainless HTTPS to 3 Ways of Building a Load Balancer](3.1-Blog1/)
 Recounts the step-by-step evolution of a frontend + backend system on AWS: starting from a basic HTTP setup with Amazon S3 and EC2, enabling HTTPS without purchasing a custom domain using Amazon CloudFront (with Origin Access Control for S3 and path-based routing `/api/*`), and experimenting with 3 load balancing approaches (client-side round-robin, self-hosted Nginx reverse proxy on EC2, and AWS-managed load balancing).

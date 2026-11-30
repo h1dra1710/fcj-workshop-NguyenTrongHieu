@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Phần này giới thiệu ba bài viết kỹ thuật của nhóm Project F. Nội dung tham khảo từ [báo cáo của Nguyễn Huy Phong](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/3-BlogsPosted); đường dẫn bài đăng cụ thể và phần đóng góp cá nhân của mình cần được bổ sung trước khi nộp báo cáo.
+Phần này giới thiệu ba bài viết kỹ thuật của nhóm Project F. Đường dẫn bài đăng cụ thể và phần đóng góp cá nhân của mình cần được bổ sung trước khi nộp báo cáo.
 
 ### [Blog 1 - Hành trình đưa hệ thống lên AWS: Từ HTTP, HTTPS không cần domain đến 3 cách làm Load Balancer](3.1-Blog1/)
 Chia sẻ quá trình từng bước đưa hệ thống gồm Frontend và Backend lên AWS: từ bản chạy HTTP thuần với Amazon S3 và EC2, bật HTTPS không cần mua tên miền riêng bằng Amazon CloudFront (kết hợp Origin Access Control cho S3 và định tuyến `/api/*`), cho đến thử nghiệm 3 cách làm Load Balancer cho Backend (chia tải ở Frontend, tự dựng Nginx Reverse Proxy trên EC2 và giải pháp managed của AWS).
