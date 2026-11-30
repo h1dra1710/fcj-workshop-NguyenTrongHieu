@@ -1,43 +1,38 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-11-28
 weight: 1
 chapter: false
 ---
 
-    
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
 ### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full Name:** Nguyen Trong Hieu
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone Number:** 0388009404
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** *Confirmation required before publishing*
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** *To be provided*
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** *To be provided*
 
-&emsp; **Class:** AWS082025
+&emsp; **Class/FCAJ Cohort:** *To be provided*
 
-&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+&emsp; **Internship Program:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Project F Role:** Member 1 — Backend Core, Membership and Events; AWS Networking/Compute
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Duration:** *Start and end dates to be confirmed*
 
-![Your profile picture](/images/avatar.png)
+![Portrait of Nguyen Trong Hieu](/fcj-workshop-NguyenTrongHieu/images/avatar-hieu.jpg)
 
 ### Report Content
 
 1.  [Worklog](1-Worklog/)
 2.  [Proposal](2-Proposal/)
-3.  [BlogsPosted](3-BlogsPosted/)
+3.  [Team Technical Articles](3-BlogsPosted/)
 4.  [Events Participated](4-EventParticipated/)
 5.  [Workshop](5-Workshop/)
 6.  [Self-evaluation](6-Self-evaluation/)

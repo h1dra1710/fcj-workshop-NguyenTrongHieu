@@ -1,39 +1,32 @@
 ---
-title: "Self-Assessment"
-date: 2024-01-01
+title: "Self-evaluation"
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Self-evaluation of my Project F work
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+As Project F's Member 1, I work on **Backend Core, club members, event series and seasons, and organizer assignments**. My AWS track covers networking, Security Groups, IAM, and backend deployment through ECR, ALB, and ECS Fargate. This draft is grounded in changes visible in the [Project F repository](https://github.com/kazetani-SE/Project-F); personal AWS lab outcomes still need supporting screenshots and configuration evidence.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+| Area | Verifiable work |
+| --- | --- |
+| Backend foundation | Response and validation handling, error handling, and the Member/Event feature structure. |
+| Member 1 features | Auth, Member/Event/Organizer integration, authorization checks, and event loading fixes. |
+| Team collaboration | PR feedback and cross-feature data contract reviews. |
+| AWS infrastructure | VPC, Security Group, IAM, ECS/ALB, and pipeline documentation; console evidence still needs review. |
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+## Lessons learned
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+- Keep authentication, authorization, and business data behind the backend rather than querying the database from the frontend.
+- Organize backend code by feature with clear DTO, mapper, repository, and service boundaries.
+- Align architecture documentation with the actual deployment: Project F currently uses **ECS Fargate + ALB** instead of the original EC2 + Nginx proposal.
 
-### Needs Improvement
+## Areas to improve
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+- Rerun PostgreSQL integration tests when Docker Engine is available and record reproducible results.
+- Add AWS Console evidence for VPC/ALB/ECS/IAM and test the deployed API directly.
+- Reconcile the architecture documentation with the team's current deployment.
+
+**Personal rating and reflection:** *To be confirmed by Nguyen Trong Hieu before submission.*

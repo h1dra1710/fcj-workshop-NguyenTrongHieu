@@ -1,4 +1,4 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://h1dra1710.github.io/fcj-workshop-NguyenTrongHieu/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
@@ -15,8 +15,8 @@ home = [ "HTML", "RSS", "JSON"]
   themeVariant = "workshop"
   # Git hub repo link
   editURL = ""
-  description = ""
-  author = "thienlh@thienlu.com"
+  description = "Báo cáo FCAJ của Nguyễn Trọng Hiếu về Project F"
+  author = "Nguyễn Trọng Hiếu"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false

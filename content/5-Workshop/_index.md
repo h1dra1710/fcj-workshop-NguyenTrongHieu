@@ -1,31 +1,25 @@
 ---
 title: "Workshop"
-date: 2024-01-01
 weight: 5
 chapter: false
-pre: " <b> 5. </b> "
+pre: "<b>5. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+# Deploy Project F on AWS
 
-#### Overview
+Project F helps the F-Code club manage event seasons, organizers, budgets, and documents. In this workshop, you will deploy the frontend and API under one hostname, connect a private PostgreSQL database, and verify sign-in and direct document upload to Amazon S3.
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+This is a **Project F team deployment guide**, adapted from [Nguyen Huy Phong's reference workshop](https://github.com/kazetani-SE/fcj-workshop-NguyenHuyPhong/tree/main/content/5-Workshop). My ownership covers Backend Core, Member/Event/Organizer features, and the AWS Networking/Compute track: VPC, Security Groups, IAM, ECR, ALB, ECS Fargate, and CI/CD. RDS/monitoring and S3/CDN are collaborative work owned by other members. AWS screenshots illustrate the team deployment; personal lab evidence must be checked against my own environment.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+## Contents
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+1. [Overview and cost](5.1-Workshop-overview/)
+2. [Prerequisites](5.2-Prerequiste/)
+3. [Network and database](5.3-Network-and-Database/)
+4. [Deploy Project F](5.4-Deploy-Project-F/)
+5. [Validation and demo](5.5-Validation-and-Demo/)
+6. [Cleanup](5.6-Cleanup/)
 
-#### Content
+Use a separate lab account or dedicated lab resources. The results described here are acceptance criteria. The demo chapter explains how to collect evidence from your deployment.
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+The layout follows the [FCAJ workshop template](https://github.com/thienluhoan/fcj-workshop-template/tree/main/content/5-Workshop).
