@@ -12,19 +12,21 @@ chapter: false
 
 &emsp; **Phone Number:** 0388009404
 
-&emsp; **Email:** *Confirmation required before publishing*
+&emsp; **Email:** tronghieu171026@gmail.com
 
-&emsp; **University:** *To be provided*
+&emsp; **University:** FPT University Ho Chi Minh City
 
-&emsp; **Major:** *To be provided*
+&emsp; **Major:** Software Engineering
 
-&emsp; **Class/FCAJ Cohort:** *To be provided*
+&emsp; **Class/FCAJ Cohort:** FCAJ-FPT-Season 4
 
-&emsp; **Internship Program:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Project F Role:** Member 1 — Backend Core, Membership and Events; AWS Networking/Compute
 
-&emsp; **Internship Duration:** *Start and end dates to be confirmed*
+&emsp; **Internship Duration:** 14/09/2026 - 14/12/2026
 
 ![Portrait of Nguyen Trong Hieu](/fcj-workshop-NguyenTrongHieu/images/avatar-hieu.jpg)
 

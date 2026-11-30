@@ -11,19 +11,21 @@ chapter: false
 
 &emsp; **Số điện thoại:** 0388009404
 
-&emsp; **Email:** *Cần xác nhận trước khi công khai*
+&emsp; **Email:** tronghieu171026@gmail.com
 
-&emsp; **Trường:** *Cần bổ sung*
+&emsp; **Trường:** Đại học FPT Thành phố Hồ Chí Minh
 
-&emsp; **Ngành:** *Cần bổ sung*
+&emsp; **Ngành:** Kỹ thuật phần mềm
 
-&emsp; **Lớp/khóa FCAJ:** *Cần bổ sung*
+&emsp; **Lớp/khóa FCAJ:** FCAJ-FPT-Season 4
 
-&emsp; **Chương trình thực tập:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+
+&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
 &emsp; **Vai trò trong Project F:** Thành viên 1 — Backend Core, Thành viên và Sự kiện; AWS Networking/Compute
 
-&emsp; **Thời gian thực tập:** *Cần xác nhận ngày bắt đầu và kết thúc*
+&emsp; **Thời gian thực tập:** 14/09/2026 - 14/12/2026
 
 ![Ảnh đại diện Nguyễn Trọng Hiếu](/fcj-workshop-NguyenTrongHieu/images/avatar-hieu.jpg)
 
